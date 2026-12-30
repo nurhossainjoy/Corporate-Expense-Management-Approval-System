@@ -214,41 +214,7 @@ The proposed system provides several potential organizational benefits:
 - Improved operational transparency
 - Simplified monthly reporting
 - Enhanced management decision-making
-
-## Project Screenshots
-
-### Main Dashboard
-
-![Main Dashboard](screenshots/dashboard.png)
-
-### Expense Submission Form
-
-![Expense Submission](screenshots/expense-submission.png)
-
-### Pending Approval
-
-![Pending Approval](screenshots/pending-approval.png)
-
-### Awaiting Payment
-
-![Awaiting Payment](screenshots/awaiting-payment.png)
-
-### Paid Expenses
-
-![Paid Expenses](screenshots/paid-expenses.png)
-
-### Rejected Expenses
-
-![Rejected Expenses](screenshots/rejected-expenses.png)
-
-### Multi-Month Filtering
-
-![Multi-Month Filtering](screenshots/month-filter.png)
-
-### Mobile Application Interface
-
-![Mobile Interface](screenshots/mobile-interface.png)
-
+  
 ## Application Setup
 
 1. Create a Google Sheets workbook containing the required data tables.
